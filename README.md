@@ -1,2 +1,2 @@
-# my-first-project.github.io
+# Сайт сервера Arcanuim!
 Сайт для майнкрафт сервера!
